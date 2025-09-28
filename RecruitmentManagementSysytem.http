@@ -1,0 +1,6 @@
+@RecruitmentManagementSysytem_HostAddress = http://localhost:5275
+
+GET {{RecruitmentManagementSysytem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
